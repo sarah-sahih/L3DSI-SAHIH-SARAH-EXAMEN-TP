@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.backup
+.env.production
+.env*.local
+
+# Expo & Mobile
+.expo/
+dist/
+web-build/
+
+# Laravel storage symlink & local uploads
+backend/public/storage
+backend/storage/app/public/attachments/
+
+# IDE / System
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
